@@ -40,7 +40,7 @@ git clone https://github.com/<codecraft09>/superstore-sales-analysis.git
 cd superstore-sales-analysis
 pip install -r requirements.txt
 
-# 1. Download the Sample Superstore CSV into data/ (see data/README.md)
+# 1. Download the Sample Superstore CSV into data/ (see data/README for Data.md)
 # 2a. Run the script
 python src/analysis.py
 # 2b. or open the notebook
