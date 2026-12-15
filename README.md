@@ -21,7 +21,7 @@ Python, Pandas, Matplotlib, Jupyter Notebook
 
 ```
 superstore-sales-analysis/
-├── data/                 # put the raw CSV here (see data/README.md)
+├── data/                 # put the raw CSV here (see data/README for Data.md)
 ├── notebooks/
 │   └── superstore_analysis.ipynb   # step-by-step analysis
 ├── src/
